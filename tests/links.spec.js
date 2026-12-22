@@ -1,11 +1,16 @@
+const fs = require('fs');
+const path = require('path');
 const { test, expect } = require('@playwright/test');
+
+const ROOT = path.resolve(__dirname, '..');
+const BLOG_POSTS = fs.readdirSync(ROOT).filter((file) => /^blog-.+\.html$/.test(file));
 
 const SITE_PAGES = [
   '/',
   '/features.html',
   '/pricing.html',
   '/blog.html',
-  '/blog-dceb-framework.html',
+  ...BLOG_POSTS.map((file) => `/${file}`),
   '/about.html',
   '/contact.html',
   '/privacy.html',
@@ -68,4 +73,16 @@ test.describe('site links', () => {
       ).toBeLessThan(400);
     }
   });
+});
+
+test.describe('blog posts', () => {
+  const sitemap = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
+  const index = fs.readFileSync(path.join(ROOT, 'blog.html'), 'utf8');
+
+  for (const file of BLOG_POSTS) {
+    test(`${file} is in the sitemap and on the blog index`, () => {
+      expect(sitemap).toContain(`<loc>https://www.podtrackerpro.com/${file}</loc>`);
+      expect(index).toContain(`href="${file}"`);
+    });
+  }
 });
