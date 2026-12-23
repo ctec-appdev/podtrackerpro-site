@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Did Your Holiday POD Sales Actually Make Money? | PODTrackerPRO</title>
+<meta name="description" content="The same POD shirt can earn $9.14 or $0.71. Work out what your holiday orders really made, and file supplier claims before the deadlines pass.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@700&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .article-shell { max-width: 860px; margin: 0 auto; }
+  .article-card {
+    background: var(--navy-mid);
+    border: 1px solid rgba(41,100,205,0.18);
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow: 0 24px 70px rgba(0,0,0,0.22);
+  }
+  .article-feature {
+    margin: 0 0 28px;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid rgba(41,100,205,0.14);
+    background: rgba(255,255,255,0.02);
+    max-height: 360px;
+  }
+  .article-feature img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+  }
+  .article-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    color: rgba(240,244,255,0.5);
+    font-size: 13px;
+    margin-bottom: 22px;
+  }
+  .article-lead {
+    font-size: 20px;
+    line-height: 1.8;
+    color: rgba(240,244,255,0.9);
+    margin: 0 0 28px;
+  }
+  .article-body h2 {
+    font-family: 'Rubik', sans-serif;
+    font-size: 32px;
+    line-height: 1.15;
+    margin: 40px 0 18px;
+    color: var(--white);
+  }
+  .article-body h3 {
+    font-family: 'Rubik', sans-serif;
+    font-size: 24px;
+    line-height: 1.2;
+    margin: 28px 0 14px;
+    color: var(--teal);
+  }
+  .article-body h4 {
+    font-family: 'Rubik', sans-serif;
+    font-size: 18px;
+    line-height: 1.3;
+    margin: 22px 0 12px;
+    color: var(--white);
+  }
+  .article-body p {
+    color: rgba(240,244,255,0.86);
+    font-size: 17px;
+    line-height: 1.85;
+    margin: 0 0 18px;
+  }
+  .article-body ul {
+    margin: 0 0 20px 22px;
+    color: rgba(240,244,255,0.86);
+  }
+  .article-body li {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 8px;
+  }
+  .article-body strong { color: var(--white); }
+  .article-divider {
+    border: none;
+    border-top: 1px solid rgba(240,244,255,0.1);
+    margin: 28px 0;
+  }
+  .article-note {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 20px 22px;
+    margin: 24px 0;
+  }
+  .article-cta {
+    margin-top: 36px;
+    padding-top: 28px;
+    border-top: 1px solid rgba(240,244,255,0.1);
+  }
+  .article-cta a { color: var(--teal); }
+  .tracking-list {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 24px;
+    margin: 20px 0;
+  }
+  .tracking-list h4 {
+    margin-top: 0;
+    color: var(--teal);
+  }
+  .tracking-list ol {
+    margin: 0;
+    padding-left: 22px;
+  }
+  .tracking-list li {
+    margin-bottom: 12px;
+  }
+  @media (max-width: 900px) {
+    .article-card { padding: 28px; }
+    .article-body h2 { font-size: 28px; }
+    .article-body h3 { font-size: 22px; }
+    .article-lead { font-size: 18px; }
+  }
+  .article-body ol {
+    margin: 0 0 20px 22px;
+    color: rgba(240,244,255,0.86);
+  }
+  .article-body a { color: var(--teal-light); }
+  .article-body .article-small {
+    font-size: 14px;
+    line-height: 1.6;
+    color: rgba(240,244,255,0.6);
+  }
+  .table-wrap {
+    overflow-x: auto;
+    margin: 24px 0 12px;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+  }
+  .profit-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 16px;
+    color: rgba(240,244,255,0.86);
+  }
+  .profit-table th, .profit-table td {
+    padding: 12px 18px;
+    border-bottom: 1px solid rgba(240,244,255,0.08);
+    text-align: right;
+    white-space: nowrap;
+  }
+  .profit-table th[scope="row"] { text-align: left; font-weight: 400; white-space: normal; }
+  .profit-table thead th { color: var(--white); font-weight: 500; }
+  .profit-table thead th:first-child { text-align: left; }
+  .profit-table tbody tr:last-child th, .profit-table tbody tr:last-child td { border-bottom: none; }
+  .profit-table tr.total th, .profit-table tr.total td {
+    color: var(--white);
+    font-weight: 600;
+    background: var(--teal-dim);
+  }
+  @media (max-width: 600px) {
+    section { padding-left: 16px; padding-right: 16px; }
+    .article-card { padding: 22px 18px; }
+    .profit-table { font-size: 14px; }
+    .profit-table th, .profit-table td { padding: 10px 10px; }
+  }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JXQ4XZV2HN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-JXQ4XZV2HN');
+</script>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <img src="images/PODTrackerPRO_logo.png" alt="PODTrackerPRO" class="nav-logo-image">
+  </a>
+  <ul class="nav-links">
+    <li><a href="features.html">Features</a></li>
+    <li><a href="pricing.html">Pricing</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="about.html">About</a></li>
+  </ul>
+  <div class="nav-cta">
+    <a href="https://app.podtrackerpro.com/api/auth/signin?callbackUrl=%2Fdashboard" class="btn-ghost">Log In</a>
+    <a href="https://app.podtrackerpro.com/signup" class="btn-primary">Start Free</a>
+  </div>
+</nav>
+
+<div class="page-hero reveal" style="padding-bottom:36px;">
+  <div class="section-label">Profit Guide</div>
+  <h1 class="section-title" style="font-size:clamp(34px,5vw,58px);letter-spacing:-2px;">Did Your Holiday POD Sales Actually Make Money?</h1>
+  <p class="section-sub" style="margin:0 auto;text-align:center;max-width:760px;">Work out what one order really earned, then check the rest before supplier claim deadlines pass.</p>
+</div>
+
+<section style="padding-top:8px;">
+  <div class="article-shell reveal visible">
+    <article class="article-card article-body">
+      <div class="article-meta">
+        <span>January 2027</span>
+        <span>&middot;</span>
+        <span>Profit</span>
+        <span>&middot;</span>
+        <span>6 min read</span>
+      </div>
+
+      <div class="article-feature">
+        <img src="images/blog/blog_hero_holiday-profit.png" alt="Chart of one example shirt order: $9.14 profit at full price, $4.94 with an Offsite Ads fee, $4.07 on sale, and $0.71 on sale with the ads fee">
+      </div>
+
+      <p class="article-lead">The same shirt can earn you $9.14 or $0.71, depending on whether it sold at a discount and whether an ad brought in the buyer. Your sales total won't show you which one happened.</p>
+      <p>December revenue is easy to find. Profit takes more work, because the costs sit in different places: your supplier's invoices, your marketplace's fee statement and your refund history. This guide walks through one order from price to profit, then gives you a checklist for the rest.</p>
+
+      <hr class="article-divider">
+
+      <h2>Start With One Order</h2>
+      <p>Here is an example shirt sold on Etsy by a US seller for $28.00 with free shipping. The shirt and shipping costs are made up, so swap in your own. The Etsy fees use its published US rates, which we checked on December 20, 2026.</p>
+
+      <div class="table-wrap">
+        <table class="profit-table">
+          <thead><tr><th scope="col">One shirt</th><th scope="col">Full price</th><th scope="col">20% off sale</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Buyer pays</th><td>$28.00</td><td>$22.40</td></tr>
+            <tr><th scope="row">Shirt and printing (example)</th><td>-$11.00</td><td>-$11.00</td></tr>
+            <tr><th scope="row">Supplier shipping (example)</th><td>-$4.75</td><td>-$4.75</td></tr>
+            <tr><th scope="row">Etsy listing fee</th><td>-$0.20</td><td>-$0.20</td></tr>
+            <tr><th scope="row">Etsy transaction fee (6.5%)</th><td>-$1.82</td><td>-$1.46</td></tr>
+            <tr><th scope="row">Etsy payment processing (3% + $0.25)</th><td>-$1.09</td><td>-$0.92</td></tr>
+            <tr class="total"><th scope="row">Profit</th><td>$9.14</td><td>$4.07</td></tr>
+            <tr><th scope="row">Offsite Ads fee, if charged (15%)</th><td>-$4.20</td><td>-$3.36</td></tr>
+            <tr class="total"><th scope="row">Profit after the ads fee</th><td>$4.94</td><td>$0.71</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="article-small">Fee sources: <a href="https://www.etsy.com/legal/fees/">Etsy Fees &amp; Payments Policy</a> and <a href="https://help.etsy.com/hc/en-us/articles/115015628847">Etsy payment processing fees</a>. Processing is also charged on any sales tax the buyer pays, so your real fee may be a few cents higher. Rates differ outside the US.</p>
+
+      <p>A 20% discount cut this order's profit by more than half, because the shirt and the shipping cost the same either way.</p>
+
+      <hr class="article-divider">
+
+      <h2>Find the Orders That Came From Offsite Ads</h2>
+      <p>Etsy charges the Offsite Ads fee only when one of its ads leads to a sale. It applies to the whole order total, including any shipping you charge.</p>
+      <ul>
+        <li><strong>Under $10,000 in sales over the past 365 days:</strong> the fee is 15%, and you can opt out.</li>
+        <li><strong>Once you reach $10,000:</strong> the fee drops to 12%, but you can no longer opt out, even if your sales fall later.</li>
+        <li><strong>Per order:</strong> the fee is capped at $100.</li>
+      </ul>
+      <p>To see what you paid, open <strong>Shop Manager</strong>, then <strong>Finances</strong>, then <strong>Payment account</strong>. Mark every order with an Offsite Ads fee. If those orders barely break even, raise the price or, if you are allowed to, opt out.</p>
+
+      <hr class="article-divider">
+
+      <h2>Add the Cost of Refunds and Replacements</h2>
+      <p>Some sellers report lost or late packages during the holiday peak. If you sent a replacement at your own cost, you paid for that shirt twice.</p>
+      <div class="article-note">
+        <p><strong>Example:</strong> you sold 40 of the sale-price shirts at $4.07 profit each, so you expect $162.80. You also paid for 3 replacements at $15.75 each, or $47.25. Your real profit is $115.55, which is <strong>$2.89 per shirt</strong>.</p>
+      </div>
+      <p>One replacement at your own cost wipes out the profit from almost four of those sales.</p>
+      <p>If you refunded a buyer through Etsy Payments, Etsy credits back the processing fee in proportion to the refund. Check your Payment account to see what was credited, and don't assume every fee came back.</p>
+
+      <hr class="article-divider">
+
+      <h2>Claim From Your Supplier Before the Deadline</h2>
+      <p>This is the urgent part. When the supplier or carrier is at fault, you may not have to absorb the cost, but the window is short. <a href="https://help.printify.com/hc/en-us/articles/4483630299025-How-does-Printify-handle-refunds-and-returns">Printify's current rules</a> are:</p>
+      <ul>
+        <li><strong>Damaged or misprinted items:</strong> report them within 30 calendar days of delivery, with a photo.</li>
+        <li><strong>Orders that never arrived:</strong> once 30 calendar days have passed for US domestic or EU regional orders, or 45 for international ones, you have one week to report them.</li>
+        <li><strong>Not covered:</strong> wrong addresses, wrong sizes ordered and buyers who changed their mind.</li>
+      </ul>
+      <p>That means claims on early December orders can run out in the first weeks of January. Printify also notes that Etsy buyers get 180 days to report a defective item, while you get 30 days to report it to Printify. Anything that falls in that gap comes out of your profit.</p>
+      <p>Using another supplier? Look up its deadlines today.</p>
+
+      <hr class="article-divider">
+
+      <h2>Your January Profit Checklist</h2>
+      <ol>
+        <li><strong>File supplier claims first.</strong> Look for damaged, misprinted and undelivered orders.</li>
+        <li><strong>List your holiday orders.</strong> One row each, with the design, platform, price and any discount.</li>
+        <li><strong>Add what the supplier charged.</strong> Use the invoice, not the catalog price, and include shipping.</li>
+        <li><strong>Add the marketplace fees.</strong> Keep Offsite Ads in its own column.</li>
+        <li><strong>Log every refund and replacement.</strong> Note which supplier it came from and who paid.</li>
+        <li><strong>Total the profit for each design.</strong> Then divide by the number sold.</li>
+        <li><strong>Choose what happens next.</strong> Keep what earns, reprice what is close, and stop discounting anything that lost money.</li>
+      </ol>
+      <p>Short on time? Do your ten best sellers first. A thin margin costs you the most on the designs that sell the most.</p>
+      <p>If your records are spread across notes and tabs, start with <a href="blog-organize-business.html">how to organize your print on demand business</a> or <a href="blog-track-ideas.html">the best way to track ideas, keywords, and listings</a>.</p>
+
+      <hr class="article-divider">
+
+      <h2>Should PODTrackerPRO Do This for You?</h2>
+      <p>PODTrackerPRO doesn't calculate profit per listing yet, so for now this is a spreadsheet job. We are deciding what to build next, and your vote counts.</p>
+
+      <div class="article-cta">
+        <p><strong><a href="https://podtrackerpro.canny.io/feature-requests">Vote for profit per listing on our feature board</a></strong>, and tell us which costs you struggle to track.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="final-cta">
+  <div class="reveal visible">
+    <div class="section-label">Ready to Get Organized?</div>
+    <h2 class="section-title">Keep every listing in one place.</h2>
+    <p class="section-sub">Use PODTrackerPRO to track your niches, keywords, ideas, and listings. The free plan needs no credit card.</p>
+    <div class="final-cta-actions">
+      <a href="https://app.podtrackerpro.com/signup" class="btn-hero">Start Free</a>
+      <a href="features.html" class="btn-hero-secondary">See the Features -&gt;</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-brand">
+    <a href="index.html" class="nav-logo"><img src="images/PODTrackerPRO_logo.png" alt="PODTrackerPRO" class="nav-logo-image"></a>
+    <p>The command center for print-on-demand sellers.</p>
+  </div>
+  <div><div class="footer-col-title">Product</div><ul class="footer-links"><li><a href="features.html">Features</a></li><li><a href="pricing.html">Pricing</a></li></ul></div>
+  <div><div class="footer-col-title">Company</div><ul class="footer-links"><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li></ul></div>
+</footer>
+<div class="footer-bottom">
+  <p>&copy; 2026 PODTrackerPRO. All rights reserved.</p>
+  <p style="color:var(--teal);font-size:12px;">Built by a POD seller, for POD sellers.</p>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
