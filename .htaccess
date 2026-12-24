@@ -11,6 +11,9 @@ RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 # Serve the contact page through PHP so form status messages can render.
 RewriteRule ^contact(?:\.html)?$ contact.php [L]
 
+# /blog/ (old app redirects) goes to the blog index; the clean URL rule below 404s on it.
+RewriteRule ^blog/$ /blog.html [L,R=301]
+
 # Remove .html extension from URLs (clean URLs)
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME} !-f
