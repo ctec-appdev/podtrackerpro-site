@@ -16,6 +16,8 @@ permissions:
   contents: write
   pull-requests: write
   actions: write
+  checks: read # statusCheckRollup reads check runs
+  statuses: read # and commit statuses
 
 concurrency:
   group: publish-scheduled
