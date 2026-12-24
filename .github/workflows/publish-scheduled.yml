@@ -1,0 +1,87 @@
+name: Publish scheduled posts
+
+# Merges post pull requests into main on their publish date, then starts the
+# deploy. Label a PR "publish-YYYY-MM-DD" to schedule it. The label is the
+# go-ahead: only label a post once it is ready to go live.
+#
+# Scheduled workflows only run from the default branch (staging), so this file
+# must be on staging.
+
+on:
+  schedule:
+    - cron: "0 14 * * *" # 14:00 UTC every day (9am US Eastern in winter)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+concurrency:
+  group: publish-scheduled
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Merge post PRs that are due
+        id: merge
+        run: |
+          set -euo pipefail
+          today="$(date -u +%F)"
+          merged=0
+          problems=0
+
+          due="$(gh pr list --base main --state open --limit 100 \
+            --json number,isDraft,labels \
+            --jq '.[] | select(.isDraft | not) | . as $p
+                  | .labels[].name | select(test("^publish-[0-9]{4}-[0-9]{2}-[0-9]{2}$"))
+                  | "\($p.number) \(sub("^publish-"; ""))"')"
+
+          while read -r num date; do
+            [ -z "$num" ] && continue
+            if [[ "$date" > "$today" ]]; then
+              echo "#$num is scheduled for $date"
+              continue
+            fi
+
+            # Every check on the PR must have passed. main is not protected,
+            # so nothing else stops a broken post from merging.
+            checks="$(gh pr view "$num" --json statusCheckRollup --jq '.statusCheckRollup')"
+            total="$(jq 'length' <<< "$checks")"
+            bad="$(jq '[.[] | (.conclusion // .state)
+                        | select(. != "SUCCESS" and . != "SKIPPED" and . != "NEUTRAL")] | length' <<< "$checks")"
+            if [ "$total" = 0 ] || [ "$bad" != 0 ]; then
+              echo "::error::#$num is due ($date) but its checks have not all passed. Not merged."
+              problems=1
+              continue
+            fi
+
+            if gh pr merge "$num" --merge; then
+              echo "Merged #$num (scheduled for $date)"
+              merged=1
+            else
+              echo "::error::#$num is due ($date) but could not be merged (conflict?)."
+              problems=1
+            fi
+          done <<< "$due"
+
+          echo "merged=$merged" >> "$GITHUB_OUTPUT"
+          echo "problems=$problems" >> "$GITHUB_OUTPUT"
+
+      # A merge made with the workflow token does not trigger other workflows,
+      # so the "push to main" deploy has to be started here.
+      - name: Start the deploy
+        if: steps.merge.outputs.merged == '1'
+        run: gh workflow run deploy.yml --ref main -f reason="Scheduled post publish"
+
+      # Fail the run (GitHub emails a failed scheduled run) if a due post was skipped.
+      - name: Report skipped posts
+        if: steps.merge.outputs.problems == '1'
+        run: |
+          echo "::error::A post that was due today was not published. See the errors above."
+          exit 1
