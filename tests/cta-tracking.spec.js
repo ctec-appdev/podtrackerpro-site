@@ -36,6 +36,7 @@ test.describe('signup CTA analytics', () => {
 
   test('tracks pricing and blog placements', async ({ page }) => {
     await clickSignupCta(page, '/index_alt_2.html', 'a.plan-cta[href="https://app.podtrackerpro.com/signup"]', 'pricing');
+    await clickSignupCta(page, '/pricing.html', '.final-cta a[href="https://app.podtrackerpro.com/signup"]', 'final_cta');
     await clickSignupCta(page, '/blog-dceb-framework.html', 'article a[href="https://app.podtrackerpro.com/signup"]', 'blog');
   });
 });

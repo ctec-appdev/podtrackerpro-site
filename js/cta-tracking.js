@@ -5,12 +5,12 @@
     if (link.closest("nav")) return "nav";
 
     const page = window.location.pathname.split("/").pop() || "index.html";
-    if (page.startsWith("blog")) return "blog";
-    if (page === "pricing.html" || link.closest(".plan-cta, .pricing-card, [class*='pricing']")) {
-      return "pricing";
-    }
     if (link.closest("footer, .site-footer")) return "footer";
+    if (link.closest(".final-cta, .final-cta-actions")) return "final_cta";
+    if (link.closest(".plan-cta, .pricing-card, [class*='pricing']")) return "pricing";
     if (link.closest(".hero, .ptp-hero, .hero-actions, .ptp-hero-ctas")) return "hero";
+    if (page.startsWith("blog")) return "blog";
+    if (page === "pricing.html") return "pricing";
     return "final_cta";
   }
 
