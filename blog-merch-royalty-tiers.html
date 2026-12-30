@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amazon Merch Royalty Tiers: 15%, 35% and the 18th | PODTrackerPRO</title>
+<meta name="description" content="Amazon Merch pays US royalties in three groups. See what Creator, Plus and Premium pay, how your group is set, and why sales up to the 18th count.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@700&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .article-shell { max-width: 860px; margin: 0 auto; }
+  .article-card {
+    background: var(--navy-mid);
+    border: 1px solid rgba(41,100,205,0.18);
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow: 0 24px 70px rgba(0,0,0,0.22);
+  }
+  .article-feature {
+    margin: 0 0 28px;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid rgba(41,100,205,0.14);
+    background: rgba(255,255,255,0.02);
+    max-height: 360px;
+  }
+  .article-feature img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+  }
+  .article-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    color: rgba(240,244,255,0.5);
+    font-size: 13px;
+    margin-bottom: 22px;
+  }
+  .article-lead {
+    font-size: 20px;
+    line-height: 1.8;
+    color: rgba(240,244,255,0.9);
+    margin: 0 0 28px;
+  }
+  .article-body h2 {
+    font-family: 'Rubik', sans-serif;
+    font-size: 32px;
+    line-height: 1.15;
+    margin: 40px 0 18px;
+    color: var(--white);
+  }
+  .article-body h3 {
+    font-family: 'Rubik', sans-serif;
+    font-size: 24px;
+    line-height: 1.2;
+    margin: 28px 0 14px;
+    color: var(--teal);
+  }
+  .article-body h4 {
+    font-family: 'Rubik', sans-serif;
+    font-size: 18px;
+    line-height: 1.3;
+    margin: 22px 0 12px;
+    color: var(--white);
+  }
+  .article-body p {
+    color: rgba(240,244,255,0.86);
+    font-size: 17px;
+    line-height: 1.85;
+    margin: 0 0 18px;
+  }
+  .article-body ul {
+    margin: 0 0 20px 22px;
+    color: rgba(240,244,255,0.86);
+  }
+  .article-body li {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 8px;
+  }
+  .article-body strong { color: var(--white); }
+  .article-divider {
+    border: none;
+    border-top: 1px solid rgba(240,244,255,0.1);
+    margin: 28px 0;
+  }
+  .article-note {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 20px 22px;
+    margin: 24px 0;
+  }
+  .article-cta {
+    margin-top: 36px;
+    padding-top: 28px;
+    border-top: 1px solid rgba(240,244,255,0.1);
+  }
+  .article-cta a { color: var(--teal); }
+  .tracking-list {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 24px;
+    margin: 20px 0;
+  }
+  .tracking-list h4 {
+    margin-top: 0;
+    color: var(--teal);
+  }
+  .tracking-list ol {
+    margin: 0;
+    padding-left: 22px;
+  }
+  .tracking-list li {
+    margin-bottom: 12px;
+  }
+  @media (max-width: 900px) {
+    .article-card { padding: 28px; }
+    .article-body h2 { font-size: 28px; }
+    .article-body h3 { font-size: 22px; }
+    .article-lead { font-size: 18px; }
+  }
+  .article-body ol {
+    margin: 0 0 20px 22px;
+    color: rgba(240,244,255,0.86);
+  }
+  .article-body a { color: var(--teal-light); }
+  .article-body .article-small {
+    font-size: 14px;
+    line-height: 1.6;
+    color: rgba(240,244,255,0.6);
+  }
+  .table-wrap {
+    overflow-x: auto;
+    margin: 24px 0 12px;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+  }
+  .profit-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 16px;
+    color: rgba(240,244,255,0.86);
+  }
+  .profit-table th, .profit-table td {
+    padding: 12px 18px;
+    border-bottom: 1px solid rgba(240,244,255,0.08);
+    text-align: right;
+    white-space: nowrap;
+  }
+  .profit-table th[scope="row"] { text-align: left; font-weight: 400; white-space: normal; }
+  .profit-table thead th { color: var(--white); font-weight: 500; }
+  .profit-table thead th:first-child { text-align: left; }
+  .profit-table tbody tr:last-child th, .profit-table tbody tr:last-child td { border-bottom: none; }
+  .profit-table tr.total th, .profit-table tr.total td {
+    color: var(--white);
+    font-weight: 600;
+    background: var(--teal-dim);
+  }
+  @media (max-width: 600px) {
+    section { padding-left: 16px; padding-right: 16px; }
+    .article-card { padding: 22px 18px; }
+    .profit-table { font-size: 14px; }
+    .profit-table th, .profit-table td { padding: 10px 10px; }
+  }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JXQ4XZV2HN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-JXQ4XZV2HN');
+</script>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <img src="images/PODTrackerPRO_logo.png" alt="PODTrackerPRO" class="nav-logo-image">
+  </a>
+  <ul class="nav-links">
+    <li><a href="features.html">Features</a></li>
+    <li><a href="pricing.html">Pricing</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="about.html">About</a></li>
+  </ul>
+  <div class="nav-cta">
+    <a href="https://app.podtrackerpro.com/api/auth/signin?callbackUrl=%2Fdashboard" class="btn-ghost">Log In</a>
+    <a href="https://app.podtrackerpro.com/signup" class="btn-primary">Start Free</a>
+  </div>
+</nav>
+
+<div class="page-hero reveal" style="padding-bottom:36px;">
+  <div class="section-label">Amazon Merch</div>
+  <h1 class="section-title" style="font-size:clamp(34px,5vw,58px);letter-spacing:-2px;">Amazon Merch Royalty Tiers: 15%, 35% and the 18th</h1>
+  <p class="section-sub" style="margin:0 auto;text-align:center;max-width:760px;">How Amazon picks your royalty group each month, what each group pays, and the cutoff date that decides it.</p>
+</div>
+
+<section style="padding-top:8px;">
+  <div class="article-shell reveal visible">
+    <article class="article-card article-body">
+      <div class="article-meta">
+        <span>January 2027</span>
+        <span>&middot;</span>
+        <span>Amazon Merch</span>
+        <span>&middot;</span>
+        <span>6 min read</span>
+      </div>
+
+      <div class="article-feature">
+        <img src="images/blog/blog_hero_merch-royalty-tiers.png" alt="Bar chart of the royalty on a $19.99 standard t-shirt in the US: $2.44 in the Creator group, $4.88 in Plus and $5.27 in Premium">
+      </div>
+
+      <p class="article-lead">Your February royalty group is already being decided. Amazon sets it from sales that happen up to January 18, and the group you land in can halve or double what you earn on every US sale.</p>
+      <p>Since June 1, 2026, Amazon Merch on Demand pays US royalties in three groups: Creator, Plus and Premium. Which one you are in depends on how many of your sales came from traffic you sent to Amazon yourself. This guide covers what each group pays, how Amazon works out your group, and a short routine to run every month.</p>
+
+      <hr class="article-divider">
+
+      <h2>What Each Group Pays</h2>
+      <p>Amazon publishes example royalties for the Creator group. Plus pays 2 times the Creator rate and Premium pays 2.16 times. Here is what that means for a standard t-shirt in the US store, using Amazon's figures as of December 28, 2026:</p>
+
+      <div class="table-wrap">
+        <table class="profit-table">
+          <thead><tr><th scope="col">Shirt price</th><th scope="col">Creator</th><th scope="col">Plus</th><th scope="col">Premium</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">$19.99</th><td>$2.44</td><td>$4.88</td><td>$5.27</td></tr>
+            <tr><th scope="row">$23.99</th><td>$3.92</td><td>$7.84</td><td>$8.47</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="article-small">Creator figures from <a href="https://merch.amazon.com/resource/201858580">Amazon Merch on Demand: Royalties</a>. Plus and Premium are those figures times 2 and 2.16, rounded to the cent. Amazon says the groups and rates can change, so check the page before you price.</p>
+
+      <p>The big jump is from Creator to Plus: the same sale pays twice as much. Moving from Plus to Premium adds only 8%. The groups apply to US store sales only. Royalties in other stores have not changed.</p>
+
+      <hr class="article-divider">
+
+      <h2>How Amazon Picks Your Group</h2>
+      <p>Amazon looks at the share of your US <strong>unit sales</strong> that came from non-organic traffic. In Amazon's words, that is "any traffic Merch identifies as being driven by you, including via ads (whether on or off Amazon) or social media."</p>
+      <ul>
+        <li><strong>Creator:</strong> the standard rate.</li>
+        <li><strong>Plus:</strong> at least 15% of your unit sales came from traffic you drove.</li>
+        <li><strong>Premium:</strong> at least 35%.</li>
+        <li><strong>Minimum sales:</strong> you need at least 10 US unit sales a month to be in Plus or Premium.</li>
+      </ul>
+      <p>Amazon's own example: if you sold 100 units in the period and 30 came from traffic you drove, your rate is 30%. That puts you in Plus, 5 points short of Premium.</p>
+
+      <hr class="article-divider">
+
+      <h2>Why the 18th Matters</h2>
+      <p>Amazon measures the share over the <strong>60 days that end two weeks before each earnings month starts</strong>. Amazon's example: your June group is based on sales from March 19 through May 18. Two weeks before the 1st lands on the 18th whenever the month before has 31 days. After February or a 30-day month, it lands a few days earlier.</p>
+      <p>Applying the same rule to the next few months, each window closes on:</p>
+
+      <div class="table-wrap">
+        <table class="profit-table">
+          <thead><tr><th scope="col">Royalty group for</th><th scope="col">Last day that counts</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">February 2027</th><td>January 18</td></tr>
+            <tr><th scope="row">March 2027</th><td>About February 15</td></tr>
+            <tr><th scope="row">April 2027</th><td>March 18</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="article-small">Dates follow the example in Amazon's <a href="https://merch.amazon.com/resource/201846470">Merch FAQs</a>. Each window starts about 60 days before it closes. The Royalties page describes it as a "trailing two-month average", so treat these dates as close, not exact, and go by the group-change email Amazon sends you.</p>
+
+      <p>Two things follow from this:</p>
+      <ul>
+        <li><strong>Every sale counts toward two months.</strong> The windows overlap, so a rush of organic holiday sales from mid-December to January 18 sits in both your February and March windows. It pulls both percentages down, even if you drove the same traffic as usual.</li>
+        <li><strong>Pushes after the cutoff land late.</strong> Ads you run on January 20 count toward March and April, not February.</li>
+      </ul>
+      <p>If your group changes, Amazon emails you before the earnings period starts. The new rates can take up to 2 business days into the month to apply.</p>
+
+      <hr class="article-divider">
+
+      <h2>What Counts as Traffic You Drove</h2>
+      <p>This is the unclear part. Amazon names ads on or off Amazon and social media, but it doesn't publish how it matches a sale to your traffic. For Amazon Ads, you can see attributed sales in your Ads reports. For anything else, Amazon says to use the tracking from the service you used.</p>
+      <p>Some sellers report missing Plus by a fraction of a percent, and many aren't sure which of their links Amazon counted. So don't try to work out your exact percentage from your own numbers. Use the group Amazon tells you, and use your own records to see which direction you are heading.</p>
+      <div class="article-note">
+        <p><strong>Not every account can run Amazon Ads for Merch.</strong> Amazon invites accounts over time. If you haven't been invited, off-Amazon ads and social media still count as traffic you drove.</p>
+      </div>
+
+      <hr class="article-divider">
+
+      <h2>A Monthly Routine After Each Cutoff</h2>
+      <p>Once a window closes, nothing you do changes that month's group. The day after a cutoff is a good time to look back and plan the next one.</p>
+      <ol>
+        <li><strong>Write down your group.</strong> Use the group Amazon told you for the current month, and note any change email.</li>
+        <li><strong>Record the window's sales.</strong> Total US units for the window that just closed, and the units your Amazon Ads reports attribute to ads.</li>
+        <li><strong>Note what else you ran.</strong> Off-Amazon ads, social posts and links, with dates, so you can match them to sales later.</li>
+        <li><strong>Check the 10-unit minimum.</strong> In a month with fewer than 10 US sales, Plus and Premium are out of reach whatever your percentage is.</li>
+        <li><strong>Decide on the next window.</strong> If you dropped a group, or your records suggest you are close to the next one, plan your promotion so it lands before the next cutoff.</li>
+      </ol>
+      <p>Keep it in one sheet, one row a month. After three months you will see whether your share is rising or falling long before an email tells you.</p>
+      <p>For the rest of your listings, see <a href="blog-pod-seo.html">print on demand SEO for Etsy, Amazon Merch and Redbubble</a>. And if you sell on Etsy too, <a href="blog-holiday-profit.html">check what your holiday orders really earned</a>.</p>
+
+      <hr class="article-divider">
+
+      <h2>Is Moving Up a Group Worth It?</h2>
+      <p>A rough check: if you sell 50 standard shirts a month at $19.99, Creator pays about $122 and Plus about $244. So reaching Plus is worth about $122 a month on those sales. If getting there costs more than that in ads, it only pays if the ads also bring in enough extra sales. We'll work through that sum properly in a later post.</p>
+
+      <hr class="article-divider">
+
+      <h2>Should PODTrackerPRO Track This for You?</h2>
+      <p>PODTrackerPRO doesn't track royalty groups yet. We're considering a tracker where you log your group and sales each month and see your gap to 15% and 35%, with a countdown to the next cutoff. Tell us if you'd use it.</p>
+
+      <div class="article-cta">
+        <p><strong><a href="https://podtrackerpro.canny.io/feature-requests">Vote for a royalty group tracker on our feature board</a></strong>, and tell us how you track your share today.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="final-cta">
+  <div class="reveal visible">
+    <div class="section-label">Ready to Get Organized?</div>
+    <h2 class="section-title">Keep every listing in one place.</h2>
+    <p class="section-sub">Use PODTrackerPRO to track your niches, keywords, ideas, and listings. The free plan needs no credit card.</p>
+    <div class="final-cta-actions">
+      <a href="https://app.podtrackerpro.com/signup" class="btn-hero">Start Free</a>
+      <a href="features.html" class="btn-hero-secondary">See the Features -&gt;</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-brand">
+    <a href="index.html" class="nav-logo"><img src="images/PODTrackerPRO_logo.png" alt="PODTrackerPRO" class="nav-logo-image"></a>
+    <p>The command center for print-on-demand sellers.</p>
+  </div>
+  <div><div class="footer-col-title">Product</div><ul class="footer-links"><li><a href="features.html">Features</a></li><li><a href="pricing.html">Pricing</a></li></ul></div>
+  <div><div class="footer-col-title">Company</div><ul class="footer-links"><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li></ul></div>
+</footer>
+<div class="footer-bottom">
+  <p>&copy; 2026 PODTrackerPRO. All rights reserved.</p>
+  <p style="color:var(--teal);font-size:12px;">Built by a POD seller, for POD sellers.</p>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
